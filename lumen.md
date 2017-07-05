@@ -1,3 +1,4 @@
+```php
 <?php
 
 namespace App\Http\Controllers\Api\Category;
@@ -111,3 +112,4 @@ class EloquentArticleRepository implements ArticleRepositoryInterface
         return $this->builder->paginate(is_null($perPage) ? self::PER_PAGE_DEFAULT : $perPage);
     }
 }
+```
